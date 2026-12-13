@@ -7,9 +7,9 @@ M.Sc. in Computer Engineering from TELECOM Nancy (2026), including an Erasmus ex
 **Featured work** (pinned below):
 
 - **[wikilm](https://github.com/Enkodo01/wikilm)**: small language models trained from scratch on English Wikipedia, in plain PyTorch. Ablations of the modern architecture and of the Muon optimizer, the cost of repeating data, and fact recall compared with how often each fact appears in the training text. The final 100M model is on [Hugging Face](https://huggingface.co/Enkodo01/wikilm-100m).
-- **[brain_tumor_detection](https://github.com/Enkodo01/brain_tumor_detection)**: a multi-task study of whether an auxiliary segmentation head improves MRI classification calibration.
+- **[brain_tumor_detection](https://github.com/Enkodo01/brain_tumor_detection)**: brain MRI classification and segmentation, each over 3 seeds. About a third of the popular Kaggle test set turns out to have copies in its training set, and an auxiliary segmentation head gives no clear calibration gain.
 - **[he-subtype-classifier](https://github.com/Enkodo01/he-subtype-classifier)**: breast-cancer subtype classification from H&E histopathology, with a from-scratch ViT-B/16 reimplementation.
-- **[PacMan-Deep-Q-Network](https://github.com/Enkodo01/PacMan-Deep-Q-Network)**: a Deep Q-Network agent with experience replay.
+- **[PacMan-Deep-Q-Network](https://github.com/Enkodo01/PacMan-Deep-Q-Network)**: Pac-Man with the level 1 arcade ghost rules. A DQN trained with planner demonstrations (DQfD) wins every game on the default maze, and once trained on 501 mazes wins 78% of its games on mazes it has never seen.
 
 ---
 
